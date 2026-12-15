@@ -50,7 +50,7 @@ Company owners:
 
 ## Skill
 
-- `email-signature` - when Claude sends, replies to, forwards or drafts an email for you, it fetches your saved signature and appends it after the body, with your real contact details. Tell Claude when an email should go unsigned.
+- `email-signature` - when Claude sends, replies to, forwards or drafts an email for you, it fetches your saved signature and appends it after the body, with your real contact details. With no signature saved yet, it offers to make one with you. Tell Claude when an email should go unsigned.
 
 ## What it connects to
 

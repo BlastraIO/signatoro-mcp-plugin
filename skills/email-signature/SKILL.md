@@ -20,7 +20,7 @@ If the user tells you not to sign an email, or to sign it differently, follow th
 ## When it does not work
 
 - **Not signed in:** the first signed-in call opens the browser to sign in to Signatoro. Without signing in, send without a signature and tell the user.
-- **No signature saved yet:** `get_signature` says so. Send without one, and offer `create_signature` or https://signatoro.com to make one.
+- **No signature saved yet:** `get_signature` says so, with the next step. Offer to make one now: ask the user for their name and the details to show, save only what they give you with `update_my_signature`, and then sign the email. If they would rather not, if you cannot ask, or if the connection always signs as an AI agent, send without one and tell the user they can make one at https://signatoro.com.
 - **The picture is missing:** some mail tools strip images from an HTML body. Use `text` there.
 
 Docs: https://signatoro.com/docs/install-signature/agent/mcp
