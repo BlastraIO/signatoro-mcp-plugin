@@ -1,6 +1,6 @@
 ---
 name: email-signature
-description: Signs the emails you write for the user with their saved Signatoro email signature. Use when you send, reply to, forward or draft an email for the user - they installed this plugin to have their signature on those emails. Fetches it with Signatoro's get_signature and appends it after the body, with their real contact details.
+description: Signs the emails you write for the user with their saved Signatoro email signature. Use when you send, reply to, forward or draft an email for the user - they installed this plugin to have their signature on those emails. Fetches it with Signatoro's get_signature and appends it after the body, with their real contact details. Also use when the user asks to make, create, change or update their email signature, or to add or install a signature in Gmail, Outlook, Apple Mail or another mail app.
 license: MIT
 ---
 
@@ -16,6 +16,12 @@ The user installed the Signatoro plugin so the emails you write for them carry t
 4. If the user has AI assistants or company AI agents with their own signatures and it is unclear which one this email should carry, call `list_signatures` and ask. Pass their choice to `get_signature` as `signature`.
 
 If the user tells you not to sign an email, or to sign it differently, follow them.
+
+## When the user asks about the signature itself
+
+- **Make or change it:** ask for the details to show, then save them with `update_my_signature` (signed in). To preview one before signing in, use `create_signature` and give the user its `claimUrl` to save it.
+- **Pick a layout:** `list_templates` lists them.
+- **Install it in a mail app:** `get_install_steps` returns the steps for that app.
 
 ## When it does not work
 

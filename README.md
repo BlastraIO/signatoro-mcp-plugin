@@ -4,7 +4,32 @@ One email signature for humans and AI agents.
 
 Signatoro is the agentic email signature platform: save your signature once, and your people and every AI agent you connect use the same one.
 
-This plugin connects Claude Code, Codex, Cursor, Grok Bot and Grok Build to the Signatoro MCP server at `https://signatoro.com/mcp`. Every plan includes the MCP server and API, Free too.
+Ask Claude to make an HTML email signature, add your saved signature to an email it writes, change your title or phone, or walk you through installing it in Gmail, Outlook, Apple Mail and more than 25 other mail apps and help desks.
+
+This plugin connects Claude, Claude Code, Codex, Cursor, Grok Bot and Grok Build to the Signatoro MCP server at `https://signatoro.com/mcp`. Every plan includes the MCP server and API, Free too.
+
+## Sign-in
+
+**Start with no account.** Ask for a signature and you get the finished HTML and text, with a link to save it on Signatoro.
+
+**Sign in free to save it and use it in every chat.** The first time Claude needs your saved signature, your browser opens the Signatoro sign-in page (OAuth), where you approve the connection.
+
+| What you want | Sign-in |
+| --- | --- |
+| Make a new signature, see the layouts, get install steps | Optional |
+| Sign emails with your saved signature | Required |
+| Save or change your signature | Required |
+| Choose between your signature and your AI agents' signatures | Required |
+| Manage the people in your company | Required, as the company owner |
+
+## What to ask
+
+- "Reply to Dana that the invoice is paid, with my email signature"
+- "Make me an email signature"
+- "Change my title to Head of Design in my signature"
+- "How do I add my signature in Outlook?"
+- "Which signatures do my AI agents use?"
+- "Invite Sam to our company signatures as Sales Lead"
 
 ## What you get
 
@@ -22,25 +47,23 @@ This plugin connects Claude Code, Codex, Cursor, Grok Bot and Grok Build to the 
 - **Grok Build:** open `/plugins`, find **signatoro** in the Marketplace tab, and install it.
 - **Codex:** the plugin manifest is `.codex-plugin/plugin.json`.
 
-Three tools work right away. For the rest, the first call opens your browser to sign in to Signatoro. There is no API key to paste.
-
 In Claude Code and Claude, the plugin's `email-signature` skill signs the emails Claude writes for you with your saved signature, so there is nothing to add to your instructions. For other agents, add the [email signature rule](https://signatoro.com/docs/install-signature/agent#tell-your-agent-to-use-your-signature) to their instructions.
 
 ## Tools
 
-Without signing in:
+Sign-in optional:
 
-- `create_signature` - preview a signature from your name and details
+- `create_signature` - make a signature from your name and details, with a link to save it
 - `list_templates` - list the signature layouts
 - `get_install_steps` - get the steps to add a signature to your mail app
 
-Signed in:
+Sign-in required:
 
 - `get_signature` - get your saved signature, with your sender details
 - `list_signatures` - list your signatures and your AI assistants' signatures
 - `update_my_signature` - save or change your signature
 
-Company owners:
+Sign-in required, company owners:
 
 - `list_members` - list the people in your company and their invitations
 - `add_member` - invite a person to your company
@@ -50,7 +73,7 @@ Company owners:
 
 ## Skill
 
-- `email-signature` - when Claude sends, replies to, forwards or drafts an email for you, it fetches your saved signature and appends it after the body, with your real contact details. With no signature saved yet, it offers to make one with you. Tell Claude when an email should go unsigned.
+- `email-signature` - when Claude sends, replies to, forwards or drafts an email for you, it fetches your saved signature and appends it after the body, with your real contact details. With no signature saved yet, it offers to make one with you. Tell Claude when an email should go unsigned. It also makes, changes and helps install your signature when you ask.
 
 ## What it connects to
 

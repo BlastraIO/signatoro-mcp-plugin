@@ -1,7 +1,7 @@
 {
   "name": "signatoro",
-  "version": "1.3.1",
-  "description": "One email signature for humans and AI agents. Signatoro is the agentic email signature platform: save your signature once, and your people and every AI agent you connect use the same one.",
+  "version": "1.3.2",
+  "description": "One email signature for humans and AI agents. Signatoro is the agentic email signature platform: save your signature once, and your people and every AI agent you connect use the same one. Make an HTML email signature, add it to the emails your agent writes, and install it in Gmail, Outlook or Apple Mail. Make one with no account, then sign in free to save it and use it in every chat.",
   "author": {
     "name": "Signatoro",
     "url": "https://signatoro.com"
